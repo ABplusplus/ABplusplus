@@ -1,6 +1,6 @@
 ## Hi, I'm Abdellah 👋
 
-Freelance full-stack developer and founder of **AIT Studio** (Applications, Intelligence & Technologies), based near Lyon, France.
+Freelance full-stack developer and founder of **AIT Studio** (Applications, Intelligence & Technologies), based in France.
 
 I build web and mobile products end to end — from UI design to databases, payments and deployment.
 
